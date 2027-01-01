@@ -1,2 +1,1 @@
-# rok-submarine-archive
-Local-first interactive web app for studying the history and classes of Republic of Korea Navy submarines.
+개인 작업물 (진행중)

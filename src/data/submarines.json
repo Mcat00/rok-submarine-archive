@@ -1,0 +1,144 @@
+[
+  {
+    "id": "dolgorae-051",
+    "hullNumber": "SSM-051",
+    "nameKo": "돌고래함",
+    "classId": "dolgorae",
+    "builder": "코리아타코마조선공업 (진해)",
+    "launchedDate": "1983-04-02",
+    "commissionedDate": "1985",
+    "decommissionedDate": "2003",
+    "status": "decommissioned",
+    "summary": "1983년 진수된 150톤급 국산 잠수정 선도함. 본격적인 잠수함 도입 이전 대한민국 해군의 독자 건조 기술과 수중 작전 교리의 토대를 마련했다."
+  },
+  {
+    "id": "ss-061",
+    "hullNumber": "SS-061",
+    "nameKo": "장보고함",
+    "classId": "kss-1",
+    "builder": "독일 HDW (킬 조선소)",
+    "launchedDate": "1991",
+    "commissionedDate": "1993-06-01",
+    "decommissionedDate": "2025-12-29",
+    "status": "decommissioned",
+    "summary": "대한민국 해군 최초의 본격 잠수함. 1993년 취역 이후 34년간 지구 15바퀴가 넘는 약 63.3만 km를 무사고 항해하고 2025년 말 명예롭게 퇴역했다."
+  },
+  {
+    "id": "ss-062",
+    "hullNumber": "SS-062",
+    "nameKo": "이천함",
+    "classId": "kss-1",
+    "builder": "대우조선해양 (거제)",
+    "launchedDate": "1992",
+    "commissionedDate": "1994-05",
+    "status": "active",
+    "summary": "독일 기술 도입을 바탕으로 국내 조선소(거제)에서 조립·건조된 대한민국 최초의 국산 조립 잠수함(장보고급 2번함)."
+  },
+  {
+    "id": "ss-065",
+    "hullNumber": "SS-065",
+    "nameKo": "박위함",
+    "classId": "kss-1",
+    "builder": "대우조선해양 (거제)",
+    "commissionedDate": "1995",
+    "status": "active",
+    "summary": "장보고급 4번함. 2000년 RIMPAC 2000 훈련에 참가해 진해–하와이 왕복 약 30,000km 단독 항해와 뛰어난 대함·대잠 성과를 기록했다."
+  },
+  {
+    "id": "ss-066",
+    "hullNumber": "SS-066",
+    "nameKo": "이종무함",
+    "classId": "kss-1",
+    "builder": "대우조선해양 (거제)",
+    "commissionedDate": "1996",
+    "status": "active",
+    "summary": "장보고급 5번함. 1998년 대한민국 잠수함 최초로 하와이 RIMPAC 훈련에 참가해 미 핵추진잠수함 포함 다수 표적을 가상 격침하며 운용 능력을 입증했다."
+  },
+  {
+    "id": "ss-072",
+    "hullNumber": "SS-072",
+    "nameKo": "손원일함",
+    "classId": "kss-2",
+    "builder": "HD현대중공업 (울산)",
+    "launchedDate": "2006-06-09",
+    "commissionedDate": "2007-12-27",
+    "status": "active",
+    "summary": "공기불요추진(AIP) 체계를 갖춘 1,800톤급 KSS-II 선도함. 부상 없이 약 2주간 수중 작전이 가능한 2세대 잠수함 시대를 열었다."
+  },
+  {
+    "id": "ss-077",
+    "hullNumber": "SS-077",
+    "nameKo": "윤봉길함",
+    "classId": "kss-2",
+    "builder": "HD현대중공업 (울산)",
+    "launchedDate": "2014",
+    "commissionedDate": "2016",
+    "status": "active",
+    "summary": "손원일급 5번함. 2019년 괌 근해에서 실시된 한미 연합 대잠훈련 '사일런트 샤크'에 참가해 원해 연합작전 수행 능력을 입증했다."
+  },
+  {
+    "id": "ss-082",
+    "hullNumber": "SS-082",
+    "nameKo": "신돌석함",
+    "classId": "kss-2",
+    "builder": "HD현대중공업 (울산)",
+    "launchedDate": "2017-09-07",
+    "commissionedDate": "2020",
+    "status": "active",
+    "summary": "손원일급 9번함(최종함). 2017년 진수로 11년간 이어진 KSS-II 9척 진수 일정을 마무리했다."
+  },
+  {
+    "id": "kri-403",
+    "hullNumber": "KRI 403",
+    "nameKo": "나가파사함",
+    "classId": "nagapasa",
+    "builder": "대우조선해양 (거제)",
+    "launchedDate": "2016-03-24",
+    "commissionedDate": "2017-08-03",
+    "status": "active",
+    "summary": "대한민국 최초의 해외 수출 잠수함(인도네시아 해군 인도). 2011년 3척 수출 계약 체결 이후 국내 조선소에서 건조해 2017년 인도네시아에 인도했다."
+  },
+  {
+    "id": "ss-083",
+    "hullNumber": "SS-083",
+    "nameKo": "도산안창호함",
+    "classId": "kss-3-b1",
+    "builder": "대우조선해양 (거제)",
+    "launchedDate": "2018-09-14",
+    "commissionedDate": "2021-08-13",
+    "status": "active",
+    "summary": "국내 최초 독자 설계 3,000톤급 선도함. 2021년 9월 세계 7번째 SLBM 잠수함 수중 발사에 성공했고, 2026년 태평양 횡단 원해작전을 수행했다."
+  },
+  {
+    "id": "ss-085",
+    "hullNumber": "SS-085",
+    "nameKo": "안무함",
+    "classId": "kss-3-b1",
+    "builder": "대우조선해양 (거제)",
+    "launchedDate": "2020-11-10",
+    "commissionedDate": "2023-04-26",
+    "status": "active",
+    "summary": "도산안창호급 2번함. 2020년 거제에서 진수되어 시험평가를 거쳐 2023년 4월 대한민국 해군에 취역했다."
+  },
+  {
+    "id": "ss-086",
+    "hullNumber": "SS-086",
+    "nameKo": "신채호함",
+    "classId": "kss-3-b1",
+    "builder": "HD현대중공업 (울산)",
+    "launchedDate": "2021-09-28",
+    "commissionedDate": "2024-04-05",
+    "status": "active",
+    "summary": "도산안창호급 3번함. 2024년 4월 취역하며 독자 설계 3,000톤급 KSS-III Batch-I 3척 전력화를 완성했다."
+  },
+  {
+    "id": "ss-087",
+    "hullNumber": "SS-087",
+    "nameKo": "장영실함",
+    "classId": "kss-3-b2",
+    "builder": "한화오션 (거제)",
+    "launchedDate": "2025-10-22",
+    "status": "trials",
+    "summary": "3,600톤급 장보고-III Batch-II 선도함. 독자 개발 리튬이온 전지 체계와 VLS 10문을 탑재했으며 2025년 진수 후 시험평가·시운전을 거쳐 2027년 인도 예정이다."
+  }
+]
